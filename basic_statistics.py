@@ -16,6 +16,8 @@
 # MAGIC
 # MAGIC **Unidades:** "unidades sintéticas" (no representan moneda real).
 # MAGIC
+# MAGIC **Nota:** esta línea la edité desde GitHub para probar el pull en Databricks.
+# MAGIC
 # MAGIC **Política de valores faltantes:** se eliminan las filas con `amount` o `channel` vacíos antes de calcular estadísticas y gráficas. Se reporta cuántas se excluyeron.
 
 # COMMAND ----------
